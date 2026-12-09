@@ -1,0 +1,31 @@
+{
+    "version": "0.1.0",
+    "description": "Your YouTube Music and Spotify libraries in one terminal player",
+    "homepage": "https://humtui.dev",
+    "license": "MIT",
+    "depends": [
+        "extras/mpv",
+        "yt-dlp",
+        "deno"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bitknox/hum/releases/download/v0.1.0/hum-0.1.0-x86_64-pc-windows-msvc.zip",
+            "hash": "e387e2d740d488ba833924be4cfe7a40d8fde581f965dfea398bfe82631bf7ee",
+            "extract_dir": "hum-0.1.0-x86_64-pc-windows-msvc"
+        }
+    },
+    "bin": "hum.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/bitknox/hum/releases/download/v$version/hum-$version-x86_64-pc-windows-msvc.zip",
+                "hash": {
+                    "url": "$url.sha256"
+                },
+                "extract_dir": "hum-$version-x86_64-pc-windows-msvc"
+            }
+        }
+    }
+}
