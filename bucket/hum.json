@@ -1,5 +1,5 @@
 {
-    "version": "0.2.7",
+    "version": "0.2.8",
     "description": "Your YouTube Music and Spotify libraries in one terminal player",
     "homepage": "https://humtui.dev",
     "license": "MIT",
@@ -10,9 +10,9 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bitknox/hum/releases/download/v0.2.7/hum-0.2.7-x86_64-pc-windows-msvc.zip",
-            "hash": "47f0c118e45864b64b78720a7514dfde0789a58160316354dfcec396f468e209",
-            "extract_dir": "hum-0.2.7-x86_64-pc-windows-msvc"
+            "url": "https://github.com/bitknox/hum/releases/download/v0.2.8/hum-0.2.8-x86_64-pc-windows-msvc.zip",
+            "hash": "1606e2ef9958d5b1bc82b8f4dd68c9d438659d23eaeb888841245ed311972e56",
+            "extract_dir": "hum-0.2.8-x86_64-pc-windows-msvc"
         }
     },
     "bin": "hum.exe",
